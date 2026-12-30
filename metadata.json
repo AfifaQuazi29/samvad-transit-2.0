@@ -1,0 +1,6 @@
+{
+  "name": "SamvadTransit",
+  "description": "Multilingual public transport journey planner for Chhatrapati Sambhajinagar with persona-adapted layouts, animated metro route lines, exact-change fare cards, Bus Lens photo verification, and rider stop condition reports.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
